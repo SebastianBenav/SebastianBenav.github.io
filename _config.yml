@@ -1,7 +1,7 @@
-title: "Packet & Proof"
+title: "Cybersecurity Blog"
 description: "Security research, write-ups and lab notes."
-author: "Your Name"
-url: "https://YOURUSERNAME.github.io"
+author: "Sebastian Benavides"
+url: "https://SebastianBenav.github.io"
 baseurl: ""   # use "/repo-name" if the repo is not YOURUSERNAME.github.io
 permalink: /posts/:title/
 plugins: [jekyll-feed, jekyll-seo-tag, jekyll-sitemap]
