@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article>
+  <h1>{{ page.title }}</h1>
+  <p class="meta">
+    {% if page.severity %}<span class="sev {{ page.severity }}">{{ page.severity | capitalize }}</span>{% endif %}
+    <time>{{ page.date | date: "%B %-d, %Y" }}</time>
+    {% if page.tags.size > 0 %}<span>{{ page.tags | join: ", " }}</span>{% endif %}
+  </p>
+  {{ content }}
+</article>

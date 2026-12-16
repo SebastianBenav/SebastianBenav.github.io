@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<h1>{{ site.description }}</h1>
+<ul class="posts">
+  {% for post in site.posts %}
+  <li class="{{ post.severity }}">
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <p>{{ post.excerpt | strip_html | truncate: 150 }}</p>
+    <p class="meta">
+      {% if post.severity %}<span class="sev {{ post.severity }}">{{ post.severity | capitalize }}</span>{% endif %}
+      <time>{{ post.date | date: "%b %-d, %Y" }}</time>
+    </p>
+  </li>
+  {% endfor %}
+</ul>
