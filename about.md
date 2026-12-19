@@ -19,7 +19,8 @@ Write a short intro: who you are, your background and what you're working toward
   <a href="https://www.credly.com/badges/04cfcc95-68ef-46b5-862e-2c85911abbd4/public_url">CompTIA Security+</a>
 </p>
 
-Education: Bachelor of Science (B.S.) in Cybersecurity at Florida International University (FIU) | Expected: May 2027
+**Education:** B.S. in Cybersecurity, Florida International University (FIU)  
+**Expected graduation:** May 2027
 
 ### Focus areas
 
