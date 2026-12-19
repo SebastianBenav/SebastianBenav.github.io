@@ -1,16 +1,18 @@
 ---
 layout: default
+hero: true
 ---
-<h1>{{ site.description }}</h1>
-<ul class="posts">
+<h2 id="writeups" class="section">Latest write-ups</h2>
+<ul class="grid">
   {% for post in site.posts %}
-  <li class="{{ post.severity }}">
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    <p>{{ post.excerpt | strip_html | truncate: 150 }}</p>
+  <li class="card {{ post.severity }}">
     <p class="meta">
       {% if post.severity %}<span class="sev {{ post.severity }}">{{ post.severity | capitalize }}</span>{% endif %}
       <time>{{ post.date | date: "%b %-d, %Y" }}</time>
     </p>
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+    <p>{{ post.excerpt | strip_html | truncate: 150 }}</p>
+    <a class="btn small" href="{{ post.url | relative_url }}">Read</a>
   </li>
   {% endfor %}
 </ul>
