@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<section class="post">
+  <header class="major"><h1>{{ page.title }}</h1><p>{{ page.blurb }}</p></header>
+  {{ content }}
+</section>
+{% assign list = site.categories[page.cat] %}
+<section class="posts">
+  {% for post in list %}{% include card.html post=post %}{% endfor %}
+</section>
+{% unless list.size > 0 %}<section class="post"><p>No posts here yet. Add a file to <code>_posts/</code> with <code>categories: [{{ page.cat }}]</code>.</p></section>{% endunless %}

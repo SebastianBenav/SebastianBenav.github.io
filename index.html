@@ -1,18 +1,28 @@
 ---
 layout: default
-hero: true
+intro: true
 ---
-<h2 id="writeups" class="section">Latest write-ups</h2>
-<ul class="grid">
-  {% for post in site.posts %}
-  <li class="card {{ post.severity }}">
-    <p class="meta">
-      {% if post.severity %}<span class="sev {{ post.severity }}">{{ post.severity | capitalize }}</span>{% endif %}
-      <time>{{ post.date | date: "%b %-d, %Y" }}</time>
-    </p>
-    <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-    <p>{{ post.excerpt | strip_html | truncate: 150 }}</p>
-    <a class="btn small" href="{{ post.url | relative_url }}">Read</a>
-  </li>
+<article class="post featured">
+  <header class="major">
+    <h2><a href="#topics" class="scrolly">Security write-ups</a></h2>
+    <p>Research notes, lab builds and walkthroughs from the field. Pick a topic below to dive in.</p>
+  </header>
+  <ul class="actions special"><li><a href="#topics" class="button large scrolly">Explore topics</a></li></ul>
+</article>
+
+<section class="posts" id="topics">
+  {% for s in site.data.sections %}
+  <article>
+    <header><h2><a href="{{ s.url | relative_url }}">{{ s.title }}</a></h2></header>
+    <p>{{ s.desc }}</p>
+    <ul class="actions special"><li><a href="{{ s.url | relative_url }}" class="button">Browse</a></li></ul>
+  </article>
   {% endfor %}
-</ul>
+</section>
+
+<section class="post">
+  <header class="major"><h2>Latest posts</h2></header>
+</section>
+<section class="posts">
+  {% for post in site.posts limit:6 %}{% include card.html post=post %}{% endfor %}
+</section>

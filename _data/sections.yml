@@ -1,0 +1,16 @@
+- title: Malware Analysis
+  url: /malware-analysis/
+  cat: malware
+  desc: Dissecting samples and network captures to identify indicators of compromise and write up what happened.
+- title: Home Lab
+  url: /home-lab/
+  cat: homelab
+  desc: Building, attacking and defending virtual environments to practice detection, hardening and response.
+- title: Scripting
+  url: /scripting/
+  cat: scripting
+  desc: Small tools and automation for analysis, enumeration and everyday security work.
+- title: CTF
+  url: /ctf/
+  cat: ctf
+  desc: Walkthroughs of capture-the-flag challenges and the techniques behind them.

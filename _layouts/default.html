@@ -1,34 +1,71 @@
-<!doctype html>
+<!DOCTYPE HTML>
+<!--
+	Design based on Massively by HTML5 UP (html5up.net | @ajlkn)
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
   {% feed_meta %}
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&family=IBM+Plex+Sans:wght@400;600&family=Rajdhani:wght@600;700&display=swap">
-  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/theme.css' | relative_url }}">
+  <noscript><link rel="stylesheet" href="{{ '/assets/css/noscript.css' | relative_url }}"></noscript>
 </head>
-<body>
-  {% if page.hero %}
-  <section class="hero">
-    <p class="tag">// security research &amp; lab notes</p>
-    <h1 class="glitch">{{ site.title }}</h1>
-    <p class="lede">{{ site.description }}</p>
-    <a class="btn" href="#main">Continue ↓</a>
-  </section>
+<body class="is-preload">
+<div id="wrapper" class="fade-in">
+
+  {% if page.intro %}
+  <div id="intro">
+    <h1>{{ site.title }}</h1>
+    <h2>{{ site.data.profile.tagline }}</h2>
+    <p>{{ site.description }}</p>
+    <ul class="actions special"><li><a href="{{ '/about/' | relative_url }}" class="button small">About</a></li></ul>
+    <ul class="actions"><li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li></ul>
+  </div>
   {% endif %}
-  <header class="bar">
-    <div class="bar-in">
-      <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-      <nav>
-        <a href="{{ '/' | relative_url }}">Home</a>
-        <a href="{{ '/#writeups' | relative_url }}">Write-ups</a>
-        <a href="{{ '/about/' | relative_url }}">About</a>
-        <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
-      </nav>
-    </div>
-  </header>
-  <main id="main" class="wrap">{{ content }}</main>
-  <footer class="wrap">© {{ site.time | date: "%Y" }} {{ site.author }}</footer>
+
+  <header id="header"><a href="{{ '/' | relative_url }}" class="logo">{{ site.title }}</a></header>
+
+  <nav id="nav">
+    <ul class="links">
+      <li{% if page.url == '/' %} class="active"{% endif %}><a href="{{ '/' | relative_url }}">Home</a></li>
+      {% for s in site.data.sections %}
+      <li{% if page.url == s.url %} class="active"{% endif %}><a href="{{ s.url | relative_url }}">{{ s.title }}</a></li>
+      {% endfor %}
+      <li{% if page.url == '/about/' %} class="active"{% endif %}><a href="{{ '/about/' | relative_url }}">About</a></li>
+    </ul>
+    <ul class="icons">
+      {% if site.data.profile.github != "" %}<li><a href="{{ site.data.profile.github }}" class="icon brands fa-github"><span class="label">GitHub</span></a></li>{% endif %}
+      {% if site.data.profile.linkedin != "" %}<li><a href="{{ site.data.profile.linkedin }}" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>{% endif %}
+      <li><a href="{{ '/feed.xml' | relative_url }}" class="icon solid fa-rss"><span class="label">RSS</span></a></li>
+    </ul>
+  </nav>
+
+  <div id="main">{{ content }}</div>
+
+  <footer id="footer">
+    <section class="split contact">
+      <section><h3>Email</h3><p>{{ site.data.profile.email }}</p></section>
+      <section>
+        <h3>Social</h3>
+        <ul class="icons alt">
+          {% if site.data.profile.github != "" %}<li><a href="{{ site.data.profile.github }}" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>{% endif %}
+          {% if site.data.profile.linkedin != "" %}<li><a href="{{ site.data.profile.linkedin }}" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>{% endif %}
+        </ul>
+      </section>
+    </section>
+  </footer>
+
+  <div id="copyright"><ul><li>© {{ site.time | date: "%Y" }} {{ site.author }}</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul></div>
+</div>
+<script src="{{ '/assets/js/jquery.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/jquery.scrollex.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/jquery.scrolly.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/browser.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/breakpoints.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/util.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/main.js' | relative_url }}"></script>
 </body>
 </html>

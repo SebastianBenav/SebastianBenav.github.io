@@ -1,0 +1,30 @@
+/* Dark cyber re-skin of the Massively template (HTML5 UP, CCA 3.0) */
+:root{--bg:#070b16;--panel:#0e1628;--ink:#e4edf5;--body:#b4c3d6;--muted:#8499b5;--line:#1f3358;--cyan:#3fe0ff;--red:#ff3b5c;
+  --critical:#ff3b5c;--high:#ff9a3c;--medium:#ffd84a;--low:#4dffa0;--info:#3fe0ff}
+body{background-color:var(--bg)}
+#wrapper.fade-in:before{background:var(--bg)}
+#wrapper>.bg{background-color:var(--bg)!important;background-size:auto,32px 32px,32px 32px!important;background-position:center,0 0,0 0!important;background-repeat:no-repeat,repeat,repeat!important;
+  background-image:radial-gradient(circle at 50% 35%,rgba(255,59,92,.2),transparent 60%),linear-gradient(rgba(63,224,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(63,224,255,.06) 1px,transparent 1px)!important}
+#main,#navPanel{background:var(--panel)}
+#footer{background:#0a111f}
+body,input,select,textarea,#main,#footer{color:var(--body)}
+h1,h2,h3,h4,h5,h6,strong,b,a{color:var(--ink)}
+#header a,#nav a,#intro a,#copyright a,#header h1,#header h2,#intro h1,#intro h2,#intro h3,#copyright,#header,#intro,#nav{color:#fff}
+a{border-bottom-color:rgba(63,224,255,.4)}
+a:hover{color:var(--cyan)!important}
+#header .logo{border-color:var(--cyan);color:#fff}
+#nav ul.links li.active{background:var(--cyan)}
+#nav ul.links li.active a{color:var(--bg)}
+#main>*,#main>.posts>article,.box,table tbody tr,hr,#footer>section{border-color:var(--line)}
+blockquote{border-left-color:var(--cyan)}
+code,pre{background:rgba(63,224,255,.07);border-color:var(--line);color:#c6f3ff}
+.button{box-shadow:inset 0 0 0 2px var(--cyan);color:var(--cyan)!important}
+.button:hover{background:rgba(63,224,255,.12)}
+.button.primary{background:var(--cyan);color:var(--bg)!important}
+#intro .button,#header .button{color:#fff!important;box-shadow:inset 0 0 0 2px #fff}
+#navPanel,#navPanel a,#navPanel .close{color:var(--ink)}
+#navPanel .links li{border-top-color:var(--line)}
+th,table thead{color:var(--ink);border-color:var(--line)}
+/* severity labels */
+.sev{font:600 .8rem "Source Sans Pro",sans-serif;letter-spacing:.1em;text-transform:uppercase;margin-right:.6rem}
+.sev.critical{color:var(--critical)}.sev.high{color:var(--high)}.sev.medium{color:var(--medium)}.sev.low{color:var(--low)}.sev.info{color:var(--info)}

@@ -1,0 +1,8 @@
+<article>
+  <header>
+    <span class="date">{{ include.post.date | date: "%b %-d, %Y" }}</span>
+    <h2><a href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a></h2>
+  </header>
+  <p>{% if include.post.severity %}<span class="sev {{ include.post.severity }}">{{ include.post.severity }}</span>{% endif %}{{ include.post.excerpt | strip_html | truncate: 140 }}</p>
+  <ul class="actions special"><li><a href="{{ include.post.url | relative_url }}" class="button">Read</a></li></ul>
+</article>

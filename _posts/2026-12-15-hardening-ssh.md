@@ -1,6 +1,7 @@
 ---
 title: "Hardening SSH on a home lab server"
 severity: info
+categories: [homelab]
 tags: [linux, hardening]
 ---
 Three settings that shrink the attack surface of a fresh SSH server.
