@@ -5,9 +5,9 @@ permalink: /about/
 ---
 ## About me
 
-**Professional Background:** In 2024, I started out my career as a part-time help desk specialist at an MSP, where I began dabbling in scripting and supported an M365 stack. In the Summer of '25, I interned with Johnson & Johnson (J&J) as a GRC analyst, and upon finishing I took a year-long hiatus to focus on my studies. 
+I have a deep interest for subjects such as ethical hacking, programming, cryptography, and networking. Aside from being into security, I'd say I'm well entrenched in the world of electronic music, as I regularly DJ and try to produce music as often as possible. I'll try to base this site around my experience solving computer security challenges, vulnerability research, and some of the technologies I dabble with at home.
 
-This year (2026) has been the most fulfilling by far, both in terms of completing meaningful work with measurable impact and doing the things I'm passionate about. I recently wrapped up an internship with J&J as an OT Security Engineer, where I deployed Intrusion Detection Systems (IDS), wrote Bash scripts, and fixed problems genuinely setting my team back (including fixing an Excel file's API connection to an asset management db). Now, I'm working as a Network/System administrator, helping identify gaps in infrastructure monitoring, auditing an enterprise network, troubleshooting a diverse set of issues, and using PowerShell to a great part of these responsibilities. 
+**Professional Background:** I have around two years of IT experience and during this time I've had the privilege of working with VoIP, firewalls, switches, intrusion detection systems (IDS), Bash, PowerShell, REST APIs, and Active Directory among other solutions. 
 
 ### Training &amp; certifications
 
