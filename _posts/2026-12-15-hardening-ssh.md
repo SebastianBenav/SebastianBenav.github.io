@@ -1,12 +1,12 @@
 ---
-title: "Hardening SSH on a home lab server"
+title: "Natas Level 0-10 walkthrough"
 severity: info
-categories: [homelab]
-tags: [linux, hardening]
+categories: [ctf]
+tags: [web security, burp suite]
 ---
-Three settings that shrink the attack surface of a fresh SSH server.
+This write-up will be dedicated to providing readers a step-by-step breakdown for solving levels 0-10 of the Natas wargame hosted at overthewire.org. The write-up will be structured like so: if you're on section "Level <#>", you're reading the steps for getting the flag required to access level <#+1> of Natas.
 
-## Configuration
+## Level 0
 
 In `/etc/ssh/sshd_config`:
 
