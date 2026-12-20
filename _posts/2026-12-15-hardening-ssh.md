@@ -14,7 +14,7 @@ The first approach, and the simplest, is to right click on the page and click on
 
 The second approach makes use of a popular web proxy and HTTP data manipulator called Burp Suite, although you could use also similar tools (e.g., ZAP) to follow along. Assuming you've already configured your browser for proxying, 1) go to the "Target" section at the top left, 2) refresh the level's page, 3) click on the generated traffic within the "Site Map" tab, and 4) view the webserver's HTTP response, which is functionally the same thing as checking out that page's source code.
 
-![Natas level 1 screenshot](/assets/natas-level-0-burp.png)
+![Natas level 1 screenshot](/assets/Natas-level-0-burp.png) 
 
 In `/etc/ssh/sshd_config`:
 
