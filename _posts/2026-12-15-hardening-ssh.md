@@ -8,6 +8,14 @@ This write-up will be dedicated to providing readers a step-by-step breakdown fo
 
 ## Level 0
 
+There are many ways to solve this one, but I'll only go over three techniques that could we could utilize to our end. 
+
+The first approach, and the simplest, is to right click on the page and click on "View page source." Commented out at the very bottom, you'll see the password we can use to access level 1 of Natas. You'll be taking advantage of this frequently throughout the walkthrough, as here is where you'll find the HTML, JavaScript, and PHP code powering the site's functionality as well as its bugs :)
+
+The second approach makes use of a popular web proxy and HTTP data manipulator called Burp Suite, although you could use also similar tools (e.g., ZAP) to follow along. Assuming you've already configured your browser for proxying, 1) go to the "Target" section at the top left, 2) refresh the level's page, 3) click on the generated traffic within the "Site Map" tab, and 4) view the webserver's HTTP response, which is functionally the same thing as checking out that page's source code.
+
+![Natas level 1 screenshot](/assets/natas-level-0-burp.png)
+
 In `/etc/ssh/sshd_config`:
 
 ```
