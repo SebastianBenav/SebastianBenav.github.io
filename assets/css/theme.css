@@ -38,3 +38,4 @@ code,pre{background:var(--soft);border-color:var(--line);color:var(--ink)}
 /* labels on posts */
 .sev{font:600 .75rem "Source Sans Pro",sans-serif;letter-spacing:.08em;text-transform:uppercase;margin-right:.6rem}
 .sev.critical{color:var(--critical)}.sev.high{color:var(--high)}.sev.medium{color:var(--medium)}.sev.low{color:var(--low)}.sev.info{color:var(--info)}
+#main img{max-width:100%;height:auto;display:block;margin:1.5rem 0}
